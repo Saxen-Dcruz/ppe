@@ -1,0 +1,13 @@
+train: /content/My-First-Project-15/train/images
+val: /content/My-First-Project-15/valid/images
+test: /content/My-First-Project-15/test/images
+
+nc: 9
+names: ['Gloves', 'Hardhat', 'No Gloves', 'No Hardhat', 'No Safety boots', 'No Safety vest', 'Person', 'Safety boots', 'Safety vest']
+
+roboflow:
+  workspace: sagar-lf4sx
+  project: my-first-project-dxagh
+  version: 15
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/sagar-lf4sx/my-first-project-dxagh/dataset/15
